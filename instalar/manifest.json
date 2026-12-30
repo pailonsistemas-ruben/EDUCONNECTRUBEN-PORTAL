@@ -1,0 +1,17 @@
+{
+  "name": "Academia Educativa EduConnectRubén",
+  "short_name": "EduConnectRubén",
+  "description": "Portal Central Oficial de las 16 Carreras Técnicas Gratuitas — 4 Áreas, 64 Semestres y 320 Módulos.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080d1a",
+  "theme_color": "#991b1b",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
