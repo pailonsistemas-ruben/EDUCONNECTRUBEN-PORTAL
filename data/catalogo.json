@@ -143,9 +143,9 @@
       "completados": 20,
       "totalModulos": 20,
       "estado": "lista",
-      "estadoLabel": "20/20 Libros",
+      "estadoLabel": "20/20 · App Activa",
       "driveUrl": "https://drive.google.com/drive/folders/10GuadCJ1GGSzFYCXjf9_LssGuUXovML_",
-      "appUrl": "",
+      "appUrl": "https://educonnect-02-sis.netlify.app",
       "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-02-SIS"
     },
     {
