@@ -1,4 +1,4 @@
-const CACHE_NAME = 'educonnect-portal-v3';
+const CACHE_NAME = 'educonnect-portal-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -10,8 +10,13 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (e) => {
-  self.skipWaiting();
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)).catch(() => {}));
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener('activate', (e) => {
