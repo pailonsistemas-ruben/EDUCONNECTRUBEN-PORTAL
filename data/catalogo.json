@@ -7,14 +7,49 @@
     "pais": "Bolivia",
     "edicion": "Edición Oficial 2026–2027",
     "estandar": "v22.2",
-    "promptsAppUrl": "https://github.com/rubensistinf/PROMPTS-NOTEBOOK-LM"
+    "promptsAppUrl": "https://prompts-notebook-lm-p0zl.netlify.app/"
   },
   "coloresModulo": [
-    { "num": 1, "romano": "M1", "nombre": "Rojo", "hex": "#C62828", "pastel": "#FDEFEF", "desc": "Base del semestre" },
-    { "num": 2, "romano": "M2", "nombre": "Amarillo bronce", "hex": "#B7790A", "pastel": "#FEF7DC", "desc": "Herramientas clave" },
-    { "num": 3, "romano": "M3", "nombre": "Verde", "hex": "#1E8449", "pastel": "#E9F7EE", "desc": "Práctica aplicada" },
-    { "num": 4, "romano": "M4", "nombre": "Azul", "hex": "#1A56C4", "pastel": "#EAF1FF", "desc": "Control y seguridad" },
-    { "num": 5, "romano": "M5", "nombre": "Violeta", "hex": "#6D28D9", "pastel": "#F1EBFF", "desc": "Proyecto integrador" }
+    {
+      "num": 1,
+      "romano": "M1",
+      "nombre": "Rojo",
+      "hex": "#C62828",
+      "pastel": "#FDEFEF",
+      "desc": "Base del semestre"
+    },
+    {
+      "num": 2,
+      "romano": "M2",
+      "nombre": "Amarillo bronce",
+      "hex": "#B7790A",
+      "pastel": "#FEF7DC",
+      "desc": "Herramientas clave"
+    },
+    {
+      "num": 3,
+      "romano": "M3",
+      "nombre": "Verde",
+      "hex": "#1E8449",
+      "pastel": "#E9F7EE",
+      "desc": "Práctica aplicada"
+    },
+    {
+      "num": 4,
+      "romano": "M4",
+      "nombre": "Azul",
+      "hex": "#1A56C4",
+      "pastel": "#EAF1FF",
+      "desc": "Control y seguridad"
+    },
+    {
+      "num": 5,
+      "romano": "M5",
+      "nombre": "Violeta",
+      "hex": "#6D28D9",
+      "pastel": "#F1EBFF",
+      "desc": "Proyecto integrador"
+    }
   ],
   "areas": [
     {
@@ -75,14 +110,20 @@
       "emoji": "🤖",
       "enfoque": "Fundamentos de IA, APIs, RAG, MCP, agentes inteligentes, Git, creación con Flow/CapCut, automatización No-Code y consultoría.",
       "salida": "Asistencia digital, contenido IA, catálogos web, automatizaciones y consultoría para pymes.",
-      "semestres": ["Básico: Fundamentos, Agentes y Git", "Auxiliar: Docs, Flow y CapCut", "Medio I: Marketing y Video Pro", "Medio II: No-Code, Web y Agentes"],
+      "semestres": [
+        "Básico: Fundamentos, Agentes y Git",
+        "Auxiliar: Docs, Flow y CapCut",
+        "Medio I: Marketing y Video Pro",
+        "Medio II: No-Code, Web y Agentes"
+      ],
       "nota": "Uso ético y responsable de IA, protección de datos y verificación de fuentes.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "drive",
       "estadoLabel": "Base en Drive",
       "driveUrl": "https://drive.google.com/drive/folders/1cvZIP6k-aGdwEF0d8XYELGu0U9OcKR9X",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-01-IA"
     },
     {
       "numero": "02",
@@ -92,14 +133,20 @@
       "emoji": "🖥️",
       "enfoque": "Hardware/SO, bases de datos SQL, análisis de sistemas, software de inventario/ventas (POS), redes empresariales y nube.",
       "salida": "Soporte de sistemas, implementación de control de caja/stock para tiendas y soporte TI.",
-      "semestres": ["Básico: Fundamentos y Ofimática TI", "Auxiliar: Bases de Datos y SQL", "Medio I: Sistemas POS y Redes", "Medio II: Nube, Seguridad y Proyecto"],
+      "semestres": [
+        "Básico: Fundamentos y Ofimática TI",
+        "Auxiliar: Bases de Datos y SQL",
+        "Medio I: Sistemas POS y Redes",
+        "Medio II: Nube, Seguridad y Proyecto"
+      ],
       "nota": "Respaldos periódicos, protección de contraseñas y privacidad de clientes.",
       "completados": 20,
       "totalModulos": 20,
       "estado": "lista",
       "estadoLabel": "20/20 Libros",
       "driveUrl": "https://drive.google.com/drive/folders/10GuadCJ1GGSzFYCXjf9_LssGuUXovML_",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-02-SIS"
     },
     {
       "numero": "03",
@@ -109,14 +156,20 @@
       "emoji": "👨‍💻",
       "enfoque": "Lógica de programación, HTML/CSS/JS, bases de datos, backend sencillo, tiendas online y aplicaciones móviles prácticas.",
       "salida": "Sitios web, landing pages, tiendas con pedido por WhatsApp, sistemas web y apps freelance.",
-      "semestres": ["Básico: Lógica y HTML/CSS/JS", "Auxiliar: Frontend y Sitios Móviles", "Medio I: Backend, APIs y Datos", "Medio II: Apps Móviles y Despliegue"],
+      "semestres": [
+        "Básico: Lógica y HTML/CSS/JS",
+        "Auxiliar: Frontend y Sitios Móviles",
+        "Medio I: Backend, APIs y Datos",
+        "Medio II: Apps Móviles y Despliegue"
+      ],
       "nota": "Buenas prácticas de seguridad web y gestión responsable de credenciales.",
       "completados": 5,
       "totalModulos": 20,
       "estado": "progreso",
       "estadoLabel": "S1 Completo",
       "driveUrl": "https://drive.google.com/drive/folders/1b44WQdM1ex8lNoQGoXxBg86HN3FaChEx",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-03-PRG"
     },
     {
       "numero": "04",
@@ -126,14 +179,20 @@
       "emoji": "📡",
       "enfoque": "Mantenimiento de PC/laptops, reparación básica de celulares, cableado estructurado, WiFi y montaje de cámaras CCTV.",
       "salida": "Taller técnico, formateo/reparación a domicilio, redes para oficinas e instalación de cámaras.",
-      "semestres": ["Básico: PC, Diagnóstico y Redes", "Auxiliar: Soporte Celulares y WiFi", "Medio I: Cámaras CCTV y Grabadores", "Medio II: Seguridad, Alarmas y Negocio"],
+      "semestres": [
+        "Básico: PC, Diagnóstico y Redes",
+        "Auxiliar: Soporte Celulares y WiFi",
+        "Medio I: Cámaras CCTV y Grabadores",
+        "Medio II: Seguridad, Alarmas y Negocio"
+      ],
       "nota": "Prevención eléctrica, uso de pulsera antiestática y respeto a la privacidad en CCTV.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1iP2x_MKumOCmyVy4WDZtyrblRHWgY74_",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-04-SRC"
     },
     {
       "numero": "05",
@@ -143,14 +202,20 @@
       "emoji": "📱",
       "enfoque": "Identidad visual, diseño para redes, copywriting persuasivo, campañas pagadas, embudos WhatsApp y analítica básica.",
       "salida": "Manejo de redes para negocios locales, paquetes de volantes/videos y ventas digitales.",
-      "semestres": ["Básico: Marca y Diseño Digital", "Auxiliar: Redes y Contenido Móvil", "Medio I: Anuncios y Copywriting", "Medio II: Embudos, Métricas y Agencia"],
+      "semestres": [
+        "Básico: Marca y Diseño Digital",
+        "Auxiliar: Redes y Contenido Móvil",
+        "Medio I: Anuncios y Copywriting",
+        "Medio II: Embudos, Métricas y Agencia"
+      ],
       "nota": "Publicidad honesta, derechos de autor y transparencia con clientes.",
       "completados": 14,
       "totalModulos": 20,
       "estado": "progreso",
       "estadoLabel": "14/20 Libros",
       "driveUrl": "https://drive.google.com/drive/folders/1yiSGGd8HJBt--jg9-ZfPaY7L9u-faJmF",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-05-MDG"
     },
     {
       "numero": "06",
@@ -160,14 +225,20 @@
       "emoji": "💰",
       "enfoque": "Contabilidad básica, caja chica, costos y precios, facturación/impuestos prácticos, hojas de cálculo y presupuestos pyme.",
       "salida": "Asistente contable, orden de costos para emprendimientos y control financiero de tiendas.",
-      "semestres": ["Básico: Registros y Caja Diaria", "Auxiliar: Costos, Precios y Excel", "Medio I: Contabilidad e Impuestos", "Medio II: Finanzas Pyme e Informes"],
+      "semestres": [
+        "Básico: Registros y Caja Diaria",
+        "Auxiliar: Costos, Precios y Excel",
+        "Medio I: Contabilidad e Impuestos",
+        "Medio II: Finanzas Pyme e Informes"
+      ],
       "nota": "Material educativo; declaraciones fiscales oficiales deben validarse con contador habilitado.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1Pk-y2227V1giKBs0J_MzupFsj3Cu4bop",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-06-CON"
     },
     {
       "numero": "07",
@@ -177,14 +248,20 @@
       "emoji": "🗂️",
       "enfoque": "Redacción comercial, Word/Docs y PDF profesionales, archivo digital, atención al cliente, agenda y gestión de oficina.",
       "salida": "Secretariado, asistencia administrativa virtual/presencial y elaboración de documentos.",
-      "semestres": ["Básico: Redacción y Atención", "Auxiliar: Word, PDF y Presentaciones", "Medio I: Archivo y Gestión de Oficina", "Medio II: Asistencia Ejecutiva Digital"],
+      "semestres": [
+        "Básico: Redacción y Atención",
+        "Auxiliar: Word, PDF y Presentaciones",
+        "Medio I: Archivo y Gestión de Oficina",
+        "Medio II: Asistencia Ejecutiva Digital"
+      ],
       "nota": "Confidencialidad de documentos y trato respetuoso al público.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1Gqjrlx9PoDMB2cSYQlm2D8f-pMkAstyL",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-07-ADM"
     },
     {
       "numero": "08",
@@ -194,14 +271,20 @@
       "emoji": "🧸",
       "enfoque": "Desarrollo infantil, estimulación temprana, juegos didácticos, lectura de cuentos, material reciclable y rutinas de aula.",
       "salida": "Apoyo en guarderías/kínders, cuidado infantil responsable y venta de material didáctico.",
-      "semestres": ["Básico: Desarrollo y Cuidado", "Auxiliar: Estimulación y Juego", "Medio I: Didáctica y Material Lúdico", "Medio II: Planificación y Apoyo en Aula"],
+      "semestres": [
+        "Básico: Desarrollo y Cuidado",
+        "Auxiliar: Estimulación y Juego",
+        "Medio I: Didáctica y Material Lúdico",
+        "Medio II: Planificación y Apoyo en Aula"
+      ],
       "nota": "Prevención de accidentes, higiene infantil y protocolos de protección del menor.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1GHX1F3SzYjlnogpQb4_mZBkzaKQWLAJE",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-08-PAR"
     },
     {
       "numero": "09",
@@ -211,14 +294,20 @@
       "emoji": "⚡",
       "enfoque": "Fundamentos eléctricos, seguridad, circuitos domiciliarios, tableros, iluminación LED, protecciones y energía solar básica.",
       "salida": "Mantenimiento eléctrico domiciliario, cambio de luminarias y montaje solar básico.",
-      "semestres": ["Básico: Fundamentos y Seguridad", "Auxiliar: Circuitos e Iluminación", "Medio I: Tableros y Protecciones", "Medio II: Energía Solar Domiciliaria"],
+      "semestres": [
+        "Básico: Fundamentos y Seguridad",
+        "Auxiliar: Circuitos e Iluminación",
+        "Medio I: Tableros y Protecciones",
+        "Medio II: Energía Solar Domiciliaria"
+      ],
       "nota": "Riesgo eléctrico: trabajar siempre sin tensión, con EPP y supervisión práctica real.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/10SY8mAJ4GOL-Q4NeslLJPngOQegVdkzx",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-09-ELE"
     },
     {
       "numero": "10",
@@ -228,14 +317,20 @@
       "emoji": "🧵",
       "enfoque": "Uso seguro de máquina de coser, arreglos, toma de medidas, patronaje base, confección de uniformes y ropa deportiva.",
       "salida": "Taller de composturas, uniformes escolares/deportivos, pedidos por catálogo y marca propia.",
-      "semestres": ["Básico: Máquinas y Arreglos", "Auxiliar: Medidas y Patronaje Base", "Medio I: Prendas y Ropa Deportiva", "Medio II: Producción, Costos y Taller"],
+      "semestres": [
+        "Básico: Máquinas y Arreglos",
+        "Auxiliar: Medidas y Patronaje Base",
+        "Medio I: Prendas y Ropa Deportiva",
+        "Medio II: Producción, Costos y Taller"
+      ],
       "nota": "Cuidado con agujas, cuchillas y planchas; buena postura y ventilación.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1360RxT5aEmrOYi82FEywEgxXtf7uXdxK",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-10-TXT"
     },
     {
       "numero": "11",
@@ -245,14 +340,20 @@
       "emoji": "👨‍🍳",
       "enfoque": "Higiene y manipulación de alimentos, cocina base rentable, panadería/repostería, costeo de recetas y ventas por delivery.",
       "salida": "Emprendimiento de comidas, repostería por pedido, catering familiar y dark kitchen.",
-      "semestres": ["Básico: Higiene y Cocina Base", "Auxiliar: Panadería y Repostería", "Medio I: Costeo, Menú y Conservación", "Medio II: Negocio, Empaque y Delivery"],
+      "semestres": [
+        "Básico: Higiene y Cocina Base",
+        "Auxiliar: Panadería y Repostería",
+        "Medio I: Costeo, Menú y Conservación",
+        "Medio II: Negocio, Empaque y Delivery"
+      ],
       "nota": "BPM, cadena de frío, prevención de quemaduras, cortes y control de gas.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1ULrnD8_NShVJ_kFQtK72UCkTqsDd013N",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-11-GAS"
     },
     {
       "numero": "12",
@@ -262,14 +363,20 @@
       "emoji": "✂️",
       "enfoque": "Bioseguridad, corte clásico y barbería, peinados, colorimetría básica, uñas, maquillaje social y cuidado facial básico.",
       "salida": "Atención a domicilio, barbería/salón propio y venta de paquetes para eventos.",
-      "semestres": ["Básico: Bioseguridad y Cuidado", "Auxiliar: Corte, Barbería y Peinado", "Medio I: Uñas y Maquillaje Social", "Medio II: Colorimetría y Salón Propio"],
+      "semestres": [
+        "Básico: Bioseguridad y Cuidado",
+        "Auxiliar: Corte, Barbería y Peinado",
+        "Medio I: Uñas y Maquillaje Social",
+        "Medio II: Colorimetría y Salón Propio"
+      ],
       "nota": "Esterilización de herramientas, prueba de alergias y ventilación con químicos.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1j0NNpiE3RtwVz0vjWiO-fSWKx_No7-B5",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-12-BEL"
     },
     {
       "numero": "13",
@@ -279,14 +386,20 @@
       "emoji": "🎵",
       "enfoque": "Ritmo y teoría musical práctica, guitarra/teclado inicial, audio en vivo básico, grabación casera y mezcla digital.",
       "salida": "Clases iniciales, música en eventos, apoyo técnico de sonido y producción de pistas/jingles.",
-      "semestres": ["Básico: Ritmo y Teoría Práctica", "Auxiliar: Instrumento Base y Canto", "Medio I: Audio en Vivo y Micrófonos", "Medio II: Grabación y Producción Digital"],
+      "semestres": [
+        "Básico: Ritmo y Teoría Práctica",
+        "Auxiliar: Instrumento Base y Canto",
+        "Medio I: Audio en Vivo y Micrófonos",
+        "Medio II: Grabación y Producción Digital"
+      ],
       "nota": "Cuidado auditivo (límites de volumen) y manejo seguro de cables y equipos.",
-      "completados": 5,
+      "completados": 15,
       "totalModulos": 20,
       "estado": "progreso",
       "estadoLabel": "S1 Completo",
       "driveUrl": "https://drive.google.com/drive/folders/1T0QzqtROySCLKj3b6XbStA8wbjlbTW8s",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-13-MUS"
     },
     {
       "numero": "14",
@@ -296,14 +409,20 @@
       "emoji": "🩺",
       "enfoque": "Ética y bioseguridad, anatomía humana, signos vitales, primeros auxilios, cuidado del paciente, salud comunitaria y base universitaria.",
       "salida": "Apoyo en postas y clínicas, cuidado domiciliario responsable, adulto mayor y continuidad hacia licenciatura universitaria.",
-      "semestres": ["Básico: Ética, Anatomía y Signos", "Auxiliar: Auxilios y Comunidad", "Medio I: Materno, Adulto Mayor", "Medio II: Urgencias y Base Univ."],
+      "semestres": [
+        "Básico: Ética, Anatomía y Signos",
+        "Auxiliar: Auxilios y Comunidad",
+        "Medio I: Materno, Adulto Mayor",
+        "Medio II: Urgencias y Base Univ."
+      ],
       "nota": "Alcance técnico medio: procedimientos invasivos y diagnóstico corresponden al personal médico o licenciado.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1QeWFUdtamJKJLPkKnVUjl-ydlz3osFH2",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-14-ENF"
     },
     {
       "numero": "15",
@@ -313,14 +432,20 @@
       "emoji": "🐾",
       "enfoque": "Anatomía y fisiología animal, bioseguridad, semiología, parasitología, vacunación, nutrición, bovinos/camélidos (BO) y base universitaria.",
       "salida": "Apoyo en clínicas veterinarias, sanidad pecuaria básica, cuidado animal responsable y continuidad hacia la universidad.",
-      "semestres": ["Básico: Ética, Anatomía I y Bioseg.", "Auxiliar: Semiología y Nutrición", "Medio I: Especies y Reprod.", "Medio II: Urgencias y Base Univ."],
+      "semestres": [
+        "Básico: Ética, Anatomía I y Bioseg.",
+        "Auxiliar: Semiología y Nutrición",
+        "Medio I: Especies y Reprod.",
+        "Medio II: Urgencias y Base Univ."
+      ],
       "nota": "Alcance técnico medio: diagnóstico, prescripción y cirugía corresponden exclusivamente al médico veterinario titulado.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1SbS1G0UpXdX8C42RqRajpLadPFwaLG8m",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-15-VET"
     },
     {
       "numero": "16",
@@ -330,14 +455,20 @@
       "emoji": "💪",
       "enfoque": "Anatomía locomotora, fisiología, biomecánica, goniometría, ergonomía, agentes físicos, ejercicio terapéutico y base universitaria.",
       "salida": "Apoyo en centros de rehabilitación, prevención deportiva, adulto mayor y continuidad hacia licenciatura universitaria.",
-      "semestres": ["Básico: Anatomía y Valoración", "Auxiliar: Biomecánica y Ergonomía", "Medio I: Agentes y Ejercicio", "Medio II: Rehab. y Base Univ."],
+      "semestres": [
+        "Básico: Anatomía y Valoración",
+        "Auxiliar: Biomecánica y Ergonomía",
+        "Medio I: Agentes y Ejercicio",
+        "Medio II: Rehab. y Base Univ."
+      ],
       "nota": "Alcance técnico medio: evaluación diagnóstica clínica y prescripción terapéutica corresponden al fisioterapeuta/médico titulado.",
       "completados": 0,
       "totalModulos": 20,
       "estado": "proximo",
       "estadoLabel": "Próximamente",
       "driveUrl": "https://drive.google.com/drive/folders/1Cne_eAdaV3Oq_jIum5T30K3bfFb97o8n",
-      "appUrl": ""
+      "appUrl": "",
+      "repoUrl": "https://github.com/pailonsistemas-ruben/EDUCONNECT-16-FIS"
     }
   ],
   "recursos": [

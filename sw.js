@@ -1,4 +1,4 @@
-const CACHE_NAME = 'educonnect-portal-v1';
+const CACHE_NAME = 'educonnect-portal-v2';
 const ASSETS = [
   './',
   './index.html',
